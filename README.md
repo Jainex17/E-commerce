@@ -1,28 +1,36 @@
-# EZSOP (Dynamic Ecommerce Website)
+# 💻 EZSOP - Your One-Stop Shop for Electronics
 
-Live at :- https://ezsop99.000webhostapp.com/
+![websiteshowcase](https://user-images.githubusercontent.com/81921291/217268286-4e1efc2b-a9a0-40e5-b77f-b70c7fc84643.png)
 
----
-Our ecommerce website, where customers can order 
-products and admin can manage inventory, 
-categories, and orders
+An e-commerce website where users can easily purchase their favorite electronic products. 
 
-language used - PHP, Javascript, HTML, CSS, 
-and Bootstrap, MySQL.
+## 🛍️ Features for Users
+- Buy electronic products
+- Login/Register
+- Search for products
+- Add products to cart
+- Check total orders
+- Get invoices for orders
 
+## 🛠️ Features for Admin
+- Perform CRUD operations
+- Manage website
+- Manage total products
+- Manage users
+- Manage categories
+- Manage sub-categories
+- Manage orders
 
+## 💻 Built With
+- Frontend: HTML, CSS, JavaScript, Bootstrap
+- Backend: PHP, MySQL
 
-✔ We have made this website as responsive website so, customers can
-easily access our website from any device.
+## 🚀 Get started
+Feel free to fork the repo and make improvements. If you need any help, don't hesitate to mention me.
 
+Thanks for being a part of this exciting project! 🙌
 
 It is completely responsive website, to provide smooth experience...😀
 If you like my project, give it a star 😁😁😁
 
 ---
-
-# Here some screenshots:
-
-![ezsop99](https://user-images.githubusercontent.com/81921291/209457912-21757110-e88f-42e3-9d92-bfc35a3a1251.png)
-
-![ezsop99-admin-index-php](https://user-images.githubusercontent.com/81921291/209457895-ca66382d-1d89-4e0f-aea0-afc6f42a3d4a.png)
